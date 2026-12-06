@@ -1,2 +1,11 @@
 name: Instance Scheduler Reminder
 
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify workflow
+        run: "Workflow is running successfully"
