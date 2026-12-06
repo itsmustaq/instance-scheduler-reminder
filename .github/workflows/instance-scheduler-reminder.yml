@@ -8,4 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Verify workflow
-        run: "Workflow is running successfully"
+        run: echo "Workflow is running successfully"
